@@ -1,0 +1,7 @@
+# Sensitive
+.token
+.env
+*.env
+.token
+.env
+*.env
